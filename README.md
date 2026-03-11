@@ -86,10 +86,5 @@ CHALLENGE 2/
 - Diseño modular: cada responsabilidad está separada en su propio paquete.
 
 
-📬 Contacto
-Desarrollado por Pablo Cabrera como parte del curso de Practicando con Java: Challenge Conversor de Monedas, que forma parte del plan de estudios ONE | TECH FOUNDATION - Especialización Back-End que brinda la sociedad entre Oracle y Alura Latam.
 
-
-
-https://github.com/user-attachments/assets/a109ac6b-91bb-4b3c-830c-c0c772cb6594
 
